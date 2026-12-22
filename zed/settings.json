@@ -25,7 +25,7 @@
     "dock": "right",
   },
   "restore_on_startup": "launchpad",
-  "disable_ai": true,
+  "disable_ai": false,
   "icon_theme": {
     "mode": "dark",
     "light": "Material Icon Theme",
@@ -97,6 +97,12 @@
     "C": {
       "language_servers": ["clangd"],
       "format_on_save": "on",
+    },
+    "GDScript": {
+      "formatter": {
+        "external": { "command": "gdformat", "arguments": ["-"] },
+      },
+      "hard_tabs": true,
     },
   },
 
